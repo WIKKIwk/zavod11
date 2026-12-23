@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="450" viewBox="0 0 1000 450"><style>text{font-family:Arial,sans-serif;font-variant-numeric:tabular-nums}</style><defs>
+ <linearGradient id="body" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#f6fafc"/><stop offset="1" stop-color="#9caebe"/></linearGradient>
+ <linearGradient id="plate" x2="1" y2=".2"><stop stop-color="#879eb1"/><stop offset=".5" stop-color="#f9fbff"/><stop offset="1" stop-color="#bdcbd9"/></linearGradient>
+ <linearGradient id="surface" x2="0" y2="1"><stop stop-color="#f7fafc"/><stop offset="1" stop-color="#dae5ef"/></linearGradient>
+ <linearGradient id="floor" x2="0" y2="1"><stop stop-color="#c4d1dc"/><stop offset="1" stop-color="#eef3f8"/></linearGradient>
+ <radialGradient id="glass"><stop stop-color="#061626"/><stop offset=".55" stop-color="#163554"/><stop offset=".72" stop-color="#355c7e"/><stop offset="1" stop-color="#0d1f34"/></radialGradient>
+ <pattern id="grid" width="68" height="48" patternUnits="userSpaceOnUse"><path d="M68 0H0V48" fill="none" stroke="#b6c7d6" opacity=".65"/></pattern>
+ <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 10L10 0" stroke="#a7bbce" stroke-width="1.4"/></pattern>
+ <g id="head" stroke="#324b66" stroke-width="1.8">
+  <rect x="-44" y="-20" width="78" height="39" rx="8" fill="url(#body)"/>
+  <path d="M-42 9H26V17H-36Q-42 17-42 9" stroke="none" fill="#afc1d0"/>
+  <path d="M-22 -17V17M19 -17V17" stroke="#8ca1b1"/>
+  <path d="M-45 -13L-42 -22H44L39 -15H-42Z" fill="#fff"/>
+  <ellipse cx="33" cy="0" rx="8" ry="19" fill="#192e43"/>
+  <ellipse cx="35" cy="0" rx="5" ry="12" fill="url(#glass)"/>
+  <ellipse cx="36" cy="-4" rx="1.6" ry="3" fill="#d1f6ff" stroke="none"/>
+ </g>
+ <g id="flange">
+  <circle r="24" fill="url(#plate)" stroke="#38536f" stroke-width="2"/>
+  <circle r="18" fill="#e2eaf2" stroke="#8098ae" stroke-width="2"/>
+  <circle r="9" fill="#425870"/>
+ </g>
+ <g id="bullet">
+  <path d="M-18 9Q-8 -20 29 -14L59 0Q72 24 60 43L10 35Z" fill="#46627d" opacity=".14"/>
+  <use href="#flange"/>
+  <path d="M-7 -4L12 -4 26 7 19 19 -7 6Z" fill="url(#body)" stroke="#304862" stroke-width="2"/>
+  <g transform="translate(30 11) rotate(18)">
+   <path d="M-20 -20H20V21H-18Q-33 19 -33 1T-20 -20" fill="url(#body)" stroke="#314b64" stroke-width="2"/>
+   <path d="M-12 -19C-20 -10 -20 10 -12 19" fill="none" stroke="#8fa4b4" stroke-width="2"/>
+   <ellipse cx="19" cy="0" rx="17" ry="21" fill="#f4f8fd" stroke="#2c425a" stroke-width="2"/>
+   <ellipse cx="20" cy="0" rx="13" ry="17" fill="#1a2b3a"/>
+   <ellipse cx="21" cy="-1" rx="9" ry="11" fill="url(#glass)" stroke="#426580"/>
+   <circle cx="24" cy="-5" r="2.8" fill="#bdddfa"/>
+   <path d="M-30 -13L-27 -22H24L33 -16H-27Z" stroke="#3c5468" stroke-width="1.6" fill="white"/>
+  </g>
+ </g>
+</defs><rect x="0" y="0" width="1000" height="450" rx="0" fill="#f1f6fb"/><rect x="64" y="103" width="872" height="283" rx="0" fill="url(#surface)"/><rect x="64" y="103" width="872" height="283" rx="0" fill="url(#grid)"/><path d="M0 74L64 103V386L0 443Z" fill="#c0d0df"/><path d="M1000 74L936 103V386L1000 443Z" fill="#cbd9e6"/><path d="M64 386H936L1000 443V450H0V443Z" fill="url(#floor)"/><rect x="64" y="373" width="872" height="13" rx="0" fill="#a0b4c7"/><path d="M64 386L936 386" stroke="#8196ad" stroke-width="3" stroke-dasharray="none" fill="none"/><path d="M64 54L64 386" stroke="#657e99" stroke-width="2" stroke-dasharray="none" fill="none"/><path d="M936 54L936 386" stroke="#657e99" stroke-width="2" stroke-dasharray="none" fill="none"/><text x="18" y="33" font-weight="600" font-size="27" fill="#1c395b" text-anchor="start">O‘ng burchak</text><text x="982" y="33" font-weight="600" font-size="27" fill="#1c395b" text-anchor="end">Chap burchak</text><g transform="translate(64 72) rotate(0.0)"><path d="M0 0L687.0 0" stroke="#485f76" stroke-width="3" stroke-dasharray="none" fill="none"/><path d="M0 0l14 -6v12Z M687.0 0l-14 -6v12Z" fill="#485f76"/></g><rect x="334.74" y="49.68" width="145.52" height="44.019999999999996" rx="7" fill="#fff"/><text x="407.5" y="82.54" font-weight="700" font-size="31" fill="#485f76" text-anchor="middle">16,90 m</text><g transform="translate(751 72) rotate(0.0)"><path d="M0 0L185.0 0" stroke="#0a57bf" stroke-width="3" stroke-dasharray="none" fill="none"/><path d="M0 0l14 -6v12Z M185.0 0l-14 -6v12Z" fill="#0a57bf"/></g><rect x="779.42" y="49.68" width="128.16000000000003" height="44.019999999999996" rx="7" fill="#fff"/><text x="843.5" y="82.54" font-weight="700" font-size="31" fill="#0a57bf" text-anchor="middle">0,95 m</text><path d="M751 50L751 386" stroke="#d14914" stroke-width="2" stroke-dasharray="7 5" fill="none"/><path d="M751 280L541 280" stroke="#0a57bf" stroke-width="2" stroke-dasharray="6 4" fill="none"/><g transform="translate(549 280) rotate(90.0)"><path d="M0 0L106.0 0" stroke="#0a57bf" stroke-width="3" stroke-dasharray="none" fill="none"/><path d="M0 0l14 -6v12Z M106.0 0l-14 -6v12Z" fill="#0a57bf"/></g><rect x="484.91999999999996" y="310.68" width="128.16000000000003" height="44.019999999999996" rx="7" fill="#fff"/><text x="549" y="343.54" font-weight="700" font-size="31" fill="#0a57bf" text-anchor="middle">2,25 m</text><text x="549" y="421" font-weight="600" font-size="24" fill="#1c395b" text-anchor="middle">Poldan</text><circle cx="751" cy="263" r="35" fill="none" stroke="#d14914" stroke-width="3"/><use href="#bullet" transform="translate(751 263) scale(-1 1)"/><circle cx="751" cy="72" r="6" fill="#d14914" stroke="white" stroke-width="2"/><path d="M772 237L808 201" stroke="#d14914" stroke-width="2.7" stroke-dasharray="none" fill="none"/><path d="M808 201L836 201" stroke="#d14914" stroke-width="2.7" stroke-dasharray="none" fill="none"/><text x="844" y="209" font-weight="700" font-size="28" fill="#d14914" text-anchor="start">E02</text><text x="17" y="424" font-weight="500" font-size="20" fill="#485f76" text-anchor="start">Sxema · masshtabsiz</text></svg>
