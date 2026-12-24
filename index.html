@@ -590,6 +590,7 @@ dialog:not([open]){display:none}
 .efFoot{font-size:13px;color:#405977;line-height:1.5}
 @media(max-width:680px){.pairEF,.efViews{grid-template-columns:1fr;gap:10px}.efCopy{font-size:14px}}
 @media(max-width:1420px){#changes span{display:none}}
+.simpleGuide{display:block;background:#1556a2;color:white!important;border-radius:5px;padding:9px 12px;text-align:center;font-weight:700;text-decoration:none;font-size:13px;line-height:1.25}.simpleGuide:hover{background:#103d75}.mapGuide{text-align:left;margin-bottom:7px}#popupPlacement .simpleGuide{grid-area:guide}@media(min-width:861px){#placementContent .simpleGuide{padding:7px}#popupPlacement .installBody{grid-template-areas:"guide guide" "way way" "graphic top" "graphic text" "graphic aim" "graphic foot"}}
 </style></head><body>
 <svg aria-hidden="true" width="0" height="0" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
 <defs>
@@ -807,7 +808,7 @@ function mounting(i){
  (side?'<path d="M5 39V14H44" stroke="#90a7bf" stroke-width="1.6" stroke-dasharray="3 2" fill="none"/>':'<circle cx="24" cy="24" r="20" fill="#f3f7fd" stroke="#bdcfe7"/><path d="M24 3v5M24 40v5M3 24h5M40 24h5" stroke="#92a8c5" stroke-width="1.6"/>')+
  '<g transform="'+(side?'translate(6 14) rotate('+angle+')':'translate(24 24) rotate('+(angle-90)+')')+'"><path d="M0 0H'+(side?32:15)+'m-6 -5 6 5-6 5" stroke="#145ec1" stroke-width="2.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/><circle r="3.5" fill="#145ec1"/></g></svg>';
  return '<div class="installBody"><div class="installTop"><div><span>O‘rnatish joyi</span><strong>'+m.support+'</strong></div><div><span>Poldan balandligi</span><strong>'+h+' m</strong></div></div>'+
- wayCards[i]+mountPicture(i)+'<p class="measureFrom">'+m.measure+'</p>'+
+ '<a class="simpleGuide" href="qollanma/index.html#'+code+'">'+code+' · Qadam-baqadam o‘rnatish yo‘riqnomasi →</a>'+wayCards[i]+mountPicture(i)+'<p class="measureFrom">'+m.measure+'</p>'+
  '<div class="aim"><div>'+marker(a,false)+'<div><span>Yo‘nalish (↑ 0°)</span><b>'+a+'° · '+m.direction+'</b></div></div><div>'+marker(m.tilt,true)+'<div><span>Og‘ish</span><b>'+Math.abs(m.tilt)+'° '+(m.tilt<0?'yuqoriga':'pastga')+'</b></div></div></div>'+
  '<div class="installFoot"><span>Balandlik obyektiv markazigacha o‘lchanadi.</span><a href="cards/'+code+'.jpg" target="_blank" rel="noopener">'+code+' qamrovi ↗</a></div></div>';
 }
@@ -824,7 +825,7 @@ function feature(i,selected=true){
  $('placedID').textContent=id(featured);
  $('showPlacement').textContent=id(featured)+' · O‘rnatish';
  $('placementContent').innerHTML=mounting(featured);
- $('wayPanel').innerHTML=wayCards[featured];
+ $('wayPanel').innerHTML='<a class="simpleGuide mapGuide" href="qollanma/index.html#'+id(featured)+'">'+id(featured)+' · Qadam-baqadam yo‘riqnoma →</a>'+wayCards[featured];
  if(selected)showInstall(true);
  $('lensSpec').textContent=spec(featured)+'  /  Poldan '+D.cam[featured][2].toFixed(2).replace('.',',')+' m';
  all('.cameraRow').forEach((el,n)=>el.setAttribute('aria-pressed',featured===Number(el.dataset.cam)));
